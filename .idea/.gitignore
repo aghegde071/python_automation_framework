@@ -1,0 +1,8 @@
+# Default ignored files
+/../../python_automation_framework /.idea/shelf/
+/../../python_automation_framework /.idea/workspace.xml
+# Editor-based HTTP Client requests
+/../../python_automation_framework /.idea/httpRequests/
+# Datasource local storage ignored files
+/../../python_automation_framework /.idea/dataSources/
+/../../python_automation_framework /.idea/dataSources.local.xml
